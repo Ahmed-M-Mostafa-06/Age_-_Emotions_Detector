@@ -1,0 +1,42 @@
+{
+  "run": "age_bert",
+  "task": "age",
+  "accuracy": 0.8511119898550527,
+  "macro_f1": 0.8322457383996635,
+  "weighted_f1": 0.8512937944250669,
+  "n_train": 120000,
+  "n_test": 73337,
+  "per_class": {
+    "teen": {
+      "precision": 0.772233564720294,
+      "recall": 0.7797798210530656,
+      "f1-score": 0.7759883470447039,
+      "support": 24253.0
+    },
+    "adult": {
+      "precision": 0.8906585870166028,
+      "recall": 0.8863580800260777,
+      "f1-score": 0.8885031297546232,
+      "support": 49084.0
+    },
+    "accuracy": 0.8511119898550527,
+    "macro avg": {
+      "precision": 0.8314460758684484,
+      "recall": 0.8330689505395716,
+      "f1-score": 0.8322457383996635,
+      "support": 73337.0
+    },
+    "weighted avg": {
+      "precision": 0.8514946988598419,
+      "recall": 0.8511119898550527,
+      "f1-score": 0.8512937944250669,
+      "support": 73337.0
+    }
+  },
+  "best_epoch": 2,
+  "val_macro_f1": 0.8390710101466714,
+  "max_train_used": 120000,
+  "author_accuracy": 0.9304042179261863,
+  "author_macro_f1": 0.9283563433462246,
+  "n_authors": 2845
+}
