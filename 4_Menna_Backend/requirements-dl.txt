@@ -1,0 +1,7 @@
+# Only needed for Keras models (AED_*_MODEL=keras): rnn / bilstm / bert / roberta
+-r requirements.txt
+tensorflow
+keras
+# keras-hub is only used to REGISTER the BERT / RoBERTa classes so model.keras can be loaded.
+# Tokenization does not use it (nor tensorflow-text): see app/services/subword_tokenizers.py
+keras-hub
