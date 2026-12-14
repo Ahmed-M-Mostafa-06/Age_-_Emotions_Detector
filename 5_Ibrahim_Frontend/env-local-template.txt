@@ -1,0 +1,43 @@
+# ==============================================================
+# AI conversation settings. RENAME this file to  .env.local  (same folder),
+# paste your API key, then restart START.bat. .env.local is git-ignored and
+# never sent to the browser (no VITE_ prefix).
+# ==============================================================
+
+# --- AI provider (OpenAI-compatible chat API) ------------------
+# groq   → free key at https://console.groq.com/keys   (default model openai/gpt-oss-120b)
+# gemini → free key at https://aistudio.google.com/apikey (default model gemini-3.5-flash-lite)
+# openai | ollama | custom → also set AI_BASE_URL and AI_MODEL
+AI_PROVIDER=groq
+AI_API_KEY=
+# Optional overrides (leave empty to use the provider default):
+AI_MODEL=
+AI_BASE_URL=
+# AI_TIMEOUT_MS=60000          # total time budget per reply, including retries
+# AI_ATTEMPT_TIMEOUT_MS=25000  # one stuck request is cancelled after this and retried
+# AI_MAX_RETRIES=2             # retries when the provider is overloaded (HTTP 503 "high demand")
+# AI_FALLBACK_MODEL=           # optional second model, used ONLY if the main one stays unavailable
+# AI_REASONING_EFFORT=low      # groq / gemini reasoning models; set empty to disable
+# AI_JSON_MODE=true
+# AI_MAX_TOKENS=1024
+
+# Examples:
+#   Gemini:  AI_PROVIDER=gemini  AI_API_KEY=...            (model gemini-3.5-flash-lite)
+#   Ollama:  AI_PROVIDER=ollama  AI_MODEL=qwen2.5:7b       (no key, runs on this PC)
+#   Other:   AI_PROVIDER=custom  AI_BASE_URL=https://.../v1  AI_MODEL=...  AI_API_KEY=...
+
+# --- Assistant behaviour -----------------------------------------
+ASSISTANT_NAME=Nour
+# Only this computer may call the AI (protects your quota on shared Wi-Fi):
+ASSISTANT_ALLOW_LAN=false
+# ASSISTANT_RATE_LIMIT=20      # requests per minute
+
+# --- Voice (text-to-speech) ---------------------------------------
+# browser → the device's own voice (tablet / PC), free, no key   (default)
+# openai  → any OpenAI-compatible /audio/speech server (OpenAI, a local Kokoro / Piper server, …)
+TTS_PROVIDER=browser
+# TTS_BASE_URL=https://api.openai.com/v1
+# TTS_API_KEY=
+# TTS_MODEL=
+# TTS_VOICE_EN=
+# TTS_FORMAT=mp3
