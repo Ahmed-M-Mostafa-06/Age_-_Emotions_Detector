@@ -1,0 +1,17 @@
+# secrets - never commit
+.env.local
+*.local
+backend_url.txt
+# build / installs
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+*.log
+# trained models (download from Drive)
+4_Menna_Backend/models/*/
+*.keras
+*.joblib
+# licensed 3D model
+5_Ibrahim_Frontend/public/models/*.glb
